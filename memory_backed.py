@@ -26,10 +26,9 @@ store.put(
     }
 )
 
-profile = store.get(("user1",),"profile")
-preference = store.get(("user1",),"preference")
-skills = store.get(("user1",),"skills")
+results = store.search(("user1",))
 
-print(profile.value)
-print(preference.value)
-print(skills.value)
+for memory in results:
+    print("key:",memory.key)
+    print("value:",memory.value)
+    print("name:",memory.namespace)
