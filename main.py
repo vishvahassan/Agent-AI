@@ -16,7 +16,7 @@ db = Chroma.from_texts(
     texts,
     embedding = embeddings
 )
-query  = "what is python"
+query  = "what is python ?"
 
 result = db.similarity_search(query)
 
