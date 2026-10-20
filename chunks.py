@@ -8,7 +8,7 @@ llm = ChatOllama(
     model = "llama3.2",
     temperature = 0
 )
-
+ 
 loader = PyPDFLoader("vishva.resume.pdf")
 
 documents = loader.load()
