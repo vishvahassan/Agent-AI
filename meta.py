@@ -12,7 +12,7 @@ vector_store = Chroma(
 )
 
 documents = [
-    "Vishva built a RAG chatbot.",
+    "Vishva built a LLM chatbot.",
     "Vishva created a football website.",
     "Vishva worked on a Python project."
 ]
@@ -33,7 +33,7 @@ question = "What project did Vishva build?"
 results = vector_store.similarity_search(
     question,
     k=3,
-    filter={"type": "AI"}
+    filter={"type": "Web"}
 )
 
 for doc in results:
