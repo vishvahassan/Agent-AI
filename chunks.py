@@ -33,7 +33,7 @@ vector_store = Chroma.from_documents(
     collection_name="resume"
 )
 
-question = "What programming technologies does Vishva know?"
+question = "could you tell me the employeer email id?"
 
 results = vector_store.similarity_search(
     question,
