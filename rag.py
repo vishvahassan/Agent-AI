@@ -21,6 +21,6 @@ parser = JsonOutputParser()
 
 chain = prompt | llm | parser
 
-result = chain.invoke({"input": ""})
+result = chain.invoke({"input": " "})
 
 print(result)
